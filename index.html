@@ -1,0 +1,1503 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polisi Penetapan Harga Pajakan & Jualan - Microlab Technology</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#ef4444',      /* Microlab Corporate Red */
+                            redDark: '#dc2626',  /* Deep Red */
+                            slate: '#0f172a',    /* Dark Slate */
+                            slateLight: '#1e293b'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar for sidebar */
+        aside::-webkit-scrollbar {
+            width: 5px;
+        }
+        aside::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        aside::-webkit-scrollbar-thumb {
+            background: #ef4444;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <div class="min-h-screen flex flex-col md:flex-row">
+        <!-- Sidebar Navigation -->
+        <aside class="w-full md:w-80 bg-brand-slate text-white flex-shrink-0 md:sticky md:top-0 md:h-screen overflow-y-auto border-r-4 border-brand-red flex flex-col justify-between p-6">
+            <div>
+                <!-- Official Logo Container (Widescreen Optimized) -->
+                <div class="bg-white p-4 rounded-xl mb-6 shadow-md flex items-center justify-center transition-transform hover:scale-105 duration-200">
+                    <img src="mtsb.png" alt="Microlab Technology Logo" class="max-w-full h-auto object-contain max-h-16" onerror="this.onerror=null; this.src='https://placehold.co/240x80/ffffff/ef4444?text=MICROLAB+TECHNOLOGY';">
+                </div>
+                
+                <p class="text-xs text-slate-400 font-semibold tracking-wider uppercase mb-4 px-2">Dokumen Polisi Rasmi</p>
+                <nav class="space-y-1">
+                    <a href="#pengenalan" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-circle-info text-brand-red w-5"></i>
+                        <span>1.0 Pengenalan &amp; Tujuan</span>
+                    </a>
+                    <a href="#definisi" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-book text-brand-red w-5"></i>
+                        <span>2.0 Definisi &amp; Skop</span>
+                    </a>
+
+                    <!-- SEGMENT A -->
+                    <div class="pt-4 pb-1">
+                        <p class="text-[10px] text-slate-500 font-bold tracking-wider uppercase px-3">Segmen A: Perkhidmatan Pajakan</p>
+                    </div>
+                    <a href="#pajakan-kategori" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-layer-group text-brand-red w-5"></i>
+                        <span>3.0 Kategori &amp; Tempoh</span>
+                    </a>
+                    <a href="#pajakan-tamat" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-calendar-check text-brand-red w-5"></i>
+                        <span>4.0 Pelan Tamat Tempoh</span>
+                    </a>
+                    <a href="#pajakan-haas" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-arrow-trend-up text-brand-red w-5"></i>
+                        <span>5.0 Lanjutan Kontrak HaaS</span>
+                    </a>
+                    <a href="#pajakan-fmv" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-calculator text-brand-red w-5"></i>
+                        <span>6.0 Mekanisme FMV Buyout</span>
+                    </a>
+                    <a href="#pajakan-kitaran2" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-rotate-left text-brand-red w-5"></i>
+                        <span>7.0 Sewaan Kitaran Kedua</span>
+                    </a>
+
+                    <!-- SEGMENT B -->
+                    <div class="pt-4 pb-1">
+                        <p class="text-[10px] text-slate-500 font-bold tracking-wider uppercase px-3">Segmen B: Jualan &amp; Pelesenan</p>
+                    </div>
+                    <a href="#jualan-outright" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-cart-shopping text-brand-red w-5"></i>
+                        <span>8.0 Jualan Terus Komputer</span>
+                    </a>
+                    <a href="#jualan-subscription" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-file-code text-brand-red w-5"></i>
+                        <span>9.0 Pelesenan Perisian &amp; PM</span>
+                    </a>
+                    <a href="#managed-services" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-server text-brand-red w-5"></i>
+                        <span>10.0 Managed Services</span>
+                    </a>
+                    <a href="#ict-senggaraan" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white bg-slate-800">
+                        <i class="fa-solid fa-toolbox text-brand-red w-5"></i>
+                        <span class="font-semibold text-white">11.0 Kadar Senggaraan &amp; SLA</span>
+                    </a>
+
+                    <!-- SEGMENT C -->
+                    <div class="pt-4 pb-1">
+                        <p class="text-[10px] text-slate-500 font-bold tracking-wider uppercase px-3">Segmen C: Integrasi &amp; Ad-Hoc</p>
+                    </div>
+                    <a href="#servis-integrasi" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-screwdriver-wrench text-brand-red w-5"></i>
+                        <span>12.0 Pemasangan, CCTV &amp; Akses</span>
+                    </a>
+                    <a href="#servis-outsource" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-handshake text-brand-red w-5"></i>
+                        <span>13.0 Integrasi &amp; Outsource</span>
+                    </a>
+                    <a href="#servis-diagnostik" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-stethoscope text-brand-red w-5"></i>
+                        <span>14.0 Diagnostik Ad-Hoc</span>
+                    </a>
+
+                    <!-- CONTROL & RISK -->
+                    <div class="pt-4 pb-1">
+                        <p class="text-[10px] text-slate-500 font-bold tracking-wider uppercase px-3">Kawalan Risiko &amp; Lampiran</p>
+                    </div>
+                    <a href="#kawalan-diskaun" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-tags text-brand-red w-5"></i>
+                        <span>15.0 Polisi Diskaun &amp; LOA</span>
+                    </a>
+                    <a href="#pelupusan-aset" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-trash-can text-brand-red w-5"></i>
+                        <span>16.0 Pelupusan Aset &amp; CSR</span>
+                    </a>
+                    <a href="#insurans-risiko" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-shield-halved text-brand-red w-5"></i>
+                        <span>17.0 Insurans &amp; Liabiliti</span>
+                    </a>
+                    <a href="#lampiran" class="flex items-center space-x-3 px-3 py-2 rounded-lg text-sm font-medium transition duration-150 hover:bg-brand-slateLight text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-table-list text-brand-red w-5"></i>
+                        <span>18.0 Lampiran Jadual Kadar</span>
+                    </a>
+                </nav>
+            </div>
+            <!-- Sidebar Footer -->
+            <div class="pt-4 border-t border-slate-800 text-center text-xs text-slate-500">
+                <p>© 2026 Microlab Technology</p>
+                <p class="mt-1 font-semibold text-slate-400">PIRSB Subsidiary Group</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 p-6 md:p-12 overflow-y-auto h-screen">
+            <div class="max-w-[1450px] mx-auto space-y-8">
+                
+                <!-- Header Card -->
+                <header class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                    <div>
+                        <span class="text-xs font-bold text-brand-red tracking-widest uppercase">BAHAGIAN OPERASI & PERNIAGAAN</span>
+                        <h1 class="text-3xl font-extrabold text-brand-slate mt-1 tracking-tight">Polisi Penetapan Harga Pajakan &amp; Jualan Perkakasan ICT</h1>
+                        <p class="text-xs text-slate-500 mt-2">Anak Syarikat Milik Penuh Perak Industrial Resources Sdn Bhd (PIRSB)</p>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <div class="bg-brand-slate text-white px-4 py-2 rounded-lg text-xs font-mono shadow-sm text-center">
+                            No. Rujukan: MTSB-POL-02-2026
+                        </div>
+                        <div class="bg-emerald-50 text-emerald-800 px-4 py-2 rounded-lg text-xs font-semibold shadow-sm border border-emerald-100 text-center">
+                            <i class="fa-solid fa-circle-check mr-1"></i> Status: Dokumen Kemaskini S3/2026
+                        </div>
+                    </div>
+                </header>
+
+                <!-- SECTION 1.0: PENGENALAN & TUJUAN -->
+                <section id="pengenalan" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-circle-info text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">1.0 Pengenalan &amp; Tujuan</h2>
+                    </div>
+                    <div class="prose max-w-none text-slate-600 space-y-4 text-sm leading-relaxed">
+                        <p>
+                            Dokumen ini berfungsi sebagai garis panduan rasmi dan strategik bagi penyediaan dan penetapan struktur harga untuk perkhidmatan pajakan, jualan terus (outright), pelesenan perisian (langganan dan perpetual), serta perkhidmatan integrasi fizikal dan kerja-kerja sumber luar (outsource) yang ditawarkan oleh <strong>Microlab Technology Sdn Bhd</strong>.
+                        </p>
+                        <p>
+                            Dengan penandaan segmen perniagaan yang jelas, dasar ini bertujuan untuk:
+                        </p>
+                        <ul class="list-disc pl-5 space-y-2 text-slate-700">
+                            <li><strong>Menjamin Margin Keuntungan:</strong> Mengekalkan purata kadar pulangan tahunan yang sihat antara 15% hingga 25% bagi projek pajakan, serta minimum 10% hingga 15% bagi portfolio jualan terus (<em>outright</em>).</li>
+                            <li><strong>Mengoptimumkan Hasil Integrator Rakan Kongsi:</strong> Menetapkan kadar tokokan (markup) standard 10% hingga 20% ke atas kos yang dibilkan oleh pembekal pihak ketiga (SME) bagi memastikan overhed pengurusan syarikat sebagai System/Solution Integrator (SI) dilindungi sepenuhnya.</li>
+                            <li><strong>Penetapan Had Kuasa:</strong> Pemberian diskaun melalui carta kelulusan <em>Limit of Authority (LOA)</em> bagi melindungi kepentingan kewangan syarikat.</li>
+                            <li><strong>Mencegah Ketirisan Kos Operasi:</strong> Memastikan setiap kos logistik, pemasangan kabel data, penempatan peranti CCTV/Door Access, sokongan teknikal berkala (PM/CM) dan diagnostik ad-hoc dibilkan mengikut kadar pasaran.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- SECTION 2.0: DEFINISI & SKOP PERKHIDMATAN -->
+                <section id="definisi" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-book text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">2.0 Definisi &amp; Skop Perkhidmatan</h2>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                            <h3 class="font-bold text-brand-slate mb-2 flex items-center gap-2"><i class="fa-solid fa-computer text-brand-red"></i> Pajakan Komputer &amp; Peranti ICT</h3>
+                            <p class="text-slate-600 leading-relaxed text-xs">
+                                Penyediaan perkakasan komputer (Desktop, Laptop, AIO) berasaskan perjanjian sewaan komersial berkontrak standard dalam tempoh 2 hingga 5 tahun. Melibatkan kaedah dana internal (Direct Acquisition) atau pajakan pihak ketiga (Sub-lease).
+                            </p>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                            <h3 class="font-bold text-brand-slate mb-2 flex items-center gap-2"><i class="fa-solid fa-money-bill-wave text-brand-red"></i> Jualan Terus (Outright) Perkakasan</h3>
+                            <p class="text-slate-600 leading-relaxed text-xs">
+                                Penjualan terus perkakasan komputer, pelayan (server), atau rangkaian dengan pemindahan hak milik serta-merta kepada pelanggan selepas pembayaran penuh 100% dijelaskan, sifar liabiliti sewaan bulanan.
+                            </p>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                            <h3 class="font-bold text-brand-slate mb-2 flex items-center gap-2"><i class="fa-solid fa-file-invoice text-brand-red"></i> Pelesenan Perisian (Subscription &amp; Perpetual)</h3>
+                            <p class="text-slate-600 leading-relaxed text-xs">
+                                Penyediaan lesen perisian produktiviti atau sekuriti, sama ada berasaskan model langganan tahunan/bulanan berulang (Subscription) atau model hak guna kekal (Perpetual/One-Off).
+                            </p>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                            <h3 class="font-bold text-brand-slate mb-2 flex items-center gap-2"><i class="fa-solid fa-cloud-arrow-up text-brand-red"></i> Perkhidmatan Managed Services</h3>
+                            <p class="text-slate-600 leading-relaxed text-xs">
+                                Sokongan operasi IT diuruskan meliputi pengurusan pengebilan langganan bulanan teras serta penyediaan pembelian lesen khas luar negara yang tidak mempunyai wakil pengedar tempatan.
+                            </p>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 md:col-span-2">
+                            <h3 class="font-bold text-brand-slate mb-2 flex items-center gap-2"><i class="fa-solid fa-network-wired text-brand-red"></i> System / Solution Integration (SI) &amp; Perlantikan Sub-Kontraktor</h3>
+                            <p class="text-slate-600 leading-relaxed text-xs">
+                                Penyelaras solusi bersepadu yang membekal, memasang, dan menguruskan projek ICT berskala besar. Melibatkan integrasi kepakaran dalaman atau pelantikan Subject Matter Expert (SME) luaran bagi kerja kritikal seperti kabel gentian optik, pendawaian elektrik dan pemasangan solar.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+<!-- SEGMEN A: PERKHIDMATAN PAJAKAN (LEASING) -->
+                <div class="p-4 bg-brand-slate text-white rounded-xl flex items-center gap-3 shadow-md">
+                    <span class="px-3 py-1 bg-brand-red text-white text-xs font-black uppercase rounded-md">Segmen A</span>
+                    <h2 class="text-lg font-extrabold tracking-tight font-sans">Perkhidmatan Pajakan Perkakasan (Leasing Business Line)</h2>
+                </div>
+
+                <!-- SECTION 3.0: SENI BINA PENETAPAN HARGA & MODEL PAJAKAN -->
+                <section id="pajakan-kategori" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-layer-group text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">3.0 Seni Bina Penetapan Harga &amp; Model Pajakan (LTU vs LTO)</h2>
+                    </div>
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p class="leading-relaxed">
+                            Syarikat menetapkan harga bagi setiap unit peranti berdasarkan <strong>Model Tokokan Kos (Cost-Plus Pricing Model)</strong> yang diselaraskan secara langsung dengan sebut harga daripada Penyedia Dana (Funder).
+                        </p>
+
+                        <!-- Core Pricing Equations -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-brand-slate mb-2 text-xs uppercase text-brand-red">Formula Kadar Sewaan Bulanan (KSB) Pajakan Pertama (36 Bulan)</h4>
+                                <div class="bg-white p-3 rounded-lg border border-slate-200 font-mono text-xs text-brand-slate font-semibold mb-3 text-center">
+                                    KSB Pajakan Pertama = Kos Dasar Funder + Kos Overhed PM + Kadar Margin Keuntungan
+                                </div>
+                                <ul class="space-y-2 text-xs text-slate-500">
+                                    <li><strong>Kos Dasar Funder:</strong> Kos bersih bulanan Funder (1.0% - 2.5% p.a.).</li>
+                                    <li><strong>Kos Overhed PM:</strong> Kos kitaran hayat bulanan tetap (Rujuk Seksyen 3.2).</li>
+                                    <li><strong>Kadar Markup Keuntungan:</strong> Sasaran 15% - 25% setahun dari Harga Reseller peranti.</li>
+                                </ul>
+                            </div>
+
+                            <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 flex flex-col justify-between">
+                                <div>
+                                    <h4 class="font-bold text-brand-slate mb-2 text-xs uppercase text-brand-red">Formula Kos Overhed Operasi yang Dinamik</h4>
+                                    <div class="bg-white p-3 rounded-lg border border-slate-200 font-mono text-xs text-brand-slate font-semibold mb-3 text-center">
+                                        Kos Overhed = Kos PM/CM + Kos Logistik PM + Kos Logistik Pemasangan + Kos Buffer Stock
+                                    </div>
+                                    <ul class="space-y-1.5 text-xs text-slate-500">
+                                        <li><strong>Kos PM &amp; CM:</strong> Bahan guna habis &amp; kadar man-hour.</li>
+                                        <li><strong>Kos Buffer Stock:</strong> Sasaran <strong>1% - 3%</strong> unit buffer untuk sifar masa henti (zero downtime).</li>
+                                        <li><strong>Kos Logistik Pemasangan:</strong> Penghantaran, Dokumentasi dan imaging/tagging.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Phased Execution Window -->
+                        <div class="bg-blue-50/50 border border-blue-200 p-5 rounded-xl">
+                            <h4 class="font-bold text-brand-slate text-xs uppercase mb-2 flex items-center gap-1.5"><i class="fa-solid fa-route text-blue-600"></i> Logistik PM: Sistem Pelaksanaan Berfasa (Phased Execution Window)</h4>
+                            <p class="text-xs leading-relaxed text-slate-600 mb-3">
+                                Pelaksanaan Preventive Maintenance (PM) berjadual wajib disesuaikan mengikut had tenaga kerja dan bilangan peranti pelanggan bagi mengelak ketirisan kos logistik:
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                                <div class="bg-white p-3.5 rounded-lg border border-slate-200">
+                                    <span class="font-bold text-brand-slate block mb-1">Nisbah Kapasiti Standard</span>
+                                    1 technician dihadkan melakukan PM berkualiti (pembersihan fizikal dan diagnosis) pada kadar <strong>8 hingga 10 unit PC sehari</strong>. Tempoh lawatan (Block Window) dikira berdasarkan jumlah unit dibahagikan kapasiti harian ini.
+                                </div>
+                                <div class="bg-white p-3.5 rounded-lg border border-slate-200 font-mono flex flex-col justify-center text-center">
+                                    <span class="font-bold text-brand-slate text-left block font-sans mb-1">Formula Logistik PM Bulanan (Seunit)</span>
+                                    <div class="p-2 bg-slate-50 rounded border border-slate-200 font-bold text-brand-red text-[11px]">
+                                        Logistik PM = (Kos Logistik Harian &times; Jumlah Hari Pelaksanaan PM &times; Kekerapan PM Setahun) / (Jumlah Unit &times; 12 Bulan)
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- LTU vs LTO Matriks -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+                            <!-- Model LTU -->
+                            <div class="border border-slate-200 p-5 rounded-xl hover:border-brand-red transition duration-200 bg-white">
+                                <span class="text-xs font-bold text-blue-600">LEASING MODEL (BACK-TO-BACK)</span>
+                                <h4 class="font-extrabold text-brand-slate text-base mt-1 mb-2">Model Lease-to-Use (LTU)</h4>
+                                <p class="text-xs leading-relaxed mb-3">
+                                    Hak milik perundangan perkakasan kekal di bawah kawalan Penyedia Dana sepanjang tempoh kontrak dan wajib dipulangkan setelah kontrak tamat.
+                                </p>
+                                <ul class="space-y-1.5 text-xs text-slate-500">
+                                    <li class="flex items-center gap-1.5"><i class="fa-solid fa-circle-arrow-down text-blue-600 text-[10px]"></i> <strong>Kadar Funder Rendah:</strong> Funder menyerap unjuran Nilai Sisa (Residual Value - RV) peranti.</li>
+                                    <li class="flex items-center gap-1.5"><i class="fa-solid fa-user-check text-blue-600 text-[10px]"></i> <strong>Kelebihan Komersial:</strong> Sesuai untuk pelanggan yang mengutamakan kadar KSB paling minimum.</li>
+                                </ul>
+                            </div>
+                            <!-- Model LTO -->
+                            <div class="border border-slate-200 p-5 rounded-xl hover:border-brand-red transition duration-200 bg-white">
+                                <span class="text-xs font-bold text-amber-600">OWNERSHIP MODEL (BACK-TO-BACK)</span>
+                                <h4 class="font-extrabold text-brand-slate text-base mt-1 mb-2">Model Lease-to-Own (LTO)</h4>
+                                <p class="text-xs leading-relaxed mb-3">
+                                    Kontrak antara Penyedia Dana, Microlab, dan pelanggan akhir berjalan secara selari dengan sasaran hak milik mutlak dipindahkan kepada pelanggan di akhir tempoh.
+                                </p>
+                                <ul class="space-y-1.5 text-xs text-slate-500">
+                                    <li class="flex items-center gap-1.5"><i class="fa-solid fa-circle-arrow-up text-amber-600 text-[10px]"></i> <strong>Kadar Funder Tinggi:</strong> Funder melupuskan kos peranti sehingga mencapai RV RM0 pada akhir bulan sewaan.</li>
+                                    <li class="flex items-center gap-1.5"><i class="fa-solid fa-gift text-amber-600 text-[10px]"></i> <strong>Subsidi RV Internal:</strong> Syarikat boleh menyerap unjuran RV Internal <strong>5% hingga 15%</strong> ke dalam formula KSB bagi meringankan ansuran bulanan pelanggan.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Critical Note Box -->
+                        <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-xl">
+                            <div class="flex gap-3">
+                                <i class="fa-solid fa-triangle-exclamation text-amber-600 text-lg"></i>
+                                <div>
+                                    <h4 class="font-bold text-amber-800 text-sm">Pengecualian Mandatori: Semua Peralatan ICT kecuali komputer</h4>
+                                    <p class="text-xs text-amber-700 mt-1">
+                                        Semua peralatan ICT kecuali komputer dan semua Kerja-Kerja Pengkabelan (Cabling Works), sewaan adalah <strong>terhad kepada model Lease-to-Own (LTO) sahaja</strong>. Kerja pengkabelan bangunan dipersetujui bersifat kekal (permanent fixture) dan tidak boleh ditanggal atau dipulangkan semula.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 4.0: PELAN TINDAKAN PAJAKAN TAMAT TEMPOH -->
+                <section id="pajakan-tamat" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-calendar-check text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">4.0 Pelan Tindakan Pajakan Tamat Tempoh</h2>
+                    </div>
+                    <p class="text-sm text-slate-500 mb-6 leading-relaxed">
+                        Tindakan strategik bagi mengoptimumkan pengurusan aset mengikut cadangan di dalam slide perancangan komersial:
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-slate-600">
+                        <div class="p-5 bg-slate-50 rounded-xl border border-slate-100 flex flex-col justify-between">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-brand-slate text-white flex items-center justify-center font-bold text-sm mb-3">01</div>
+                                <h4 class="font-bold text-brand-slate text-base mb-2">Refresh &amp; Renew</h4>
+                                <p class="text-xs text-slate-500 leading-relaxed">
+                                    Memulangkan aset lama dan beralih kepada pembekalan perkakasan generasi baharu di bawah pengikatan perjanjian pajakan baharu.
+                                </p>
+                            </div>
+                            <span class="text-xs font-bold text-emerald-600 mt-4"><i class="fa-solid fa-circle-check text-sm mr-1"></i> Disyorkan (Pengekalan Hasil)</span>
+                        </div>
+                        <div class="p-5 bg-slate-50 rounded-xl border border-slate-100 flex flex-col justify-between">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-brand-slate text-white flex items-center justify-center font-bold text-sm mb-3">02</div>
+                                <h4 class="font-bold text-brand-slate text-base mb-2">Lanjutan Tempoh (Extension)</h4>
+                                <p class="text-xs text-slate-500 leading-relaxed">
+                                    Meneruskan pajakan aset sedia ada secara bulan ke bulan atau pelanjutan tetap 6 bulan pada kadar KSB yang dikurangkan (bergantung kepada kadar yang diberikan oleh Funder).
+                                </p>
+                            </div>
+                            <span class="text-xs font-bold text-blue-600 mt-4"><i class="fa-solid fa-clock text-sm mr-1"></i> Sila Rujuk Seksyen 5.0</span>
+                        </div>
+                        <div class="p-5 bg-slate-50 rounded-xl border border-slate-100 flex flex-col justify-between">
+                            <div>
+                                <div class="w-10 h-10 rounded-full bg-brand-slate text-white flex items-center justify-center font-bold text-sm mb-3">03</div>
+                                <h4 class="font-bold text-brand-slate text-base mb-2">Pembelian FMV (FMV Buyout)</h4>
+                                <p class="text-xs text-slate-500 leading-relaxed">
+                                    Membeli terus aset perkakasan pada nilai pasaran saksama semasa (RV akhir), sekali gus menamatkan perjanjian perkhidmatan sewaan.
+                                </p>
+                            </div>
+                            <span class="text-xs font-bold text-amber-600 mt-4"><i class="fa-solid fa-coins text-sm mr-1"></i> Sila Rujuk Seksyen 6.0</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 5.0: STRATEGI PELANJUTAN HaaS & PENGURUSAN RISIKO KONTRAK -->
+                <section id="pajakan-haas" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-arrow-trend-up text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">5.0 Strategi Pelanjutan HaaS &amp; Kawalan Risiko</h2>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 text-sm">
+                        <div class="space-y-4">
+                            <h3 class="font-bold text-brand-slate text-sm flex items-center gap-1.5"><i class="fa-solid fa-percent text-brand-red"></i> 5.1 Strategi Pelanjutan LTU: Model Pass-Through</h3>
+                            <p class="text-slate-600 leading-relaxed text-xs">
+                            Bagi mengekalkan kesetiaan pelanggan pasca-kontrak sewaan utama (HaaS) tanpa mengurangkan keuntungan bersih syarikat, Microlab mengamalkan <strong>Pilihan A: Model Pass-Through</strong> dengan memindahkan diskaun <em>x</em>% yang ditawarkan oleh rakan pembiaya (funder) terus kepada pelanggan akhir (End-User). </p>
+                            <div class="bg-red-50 border border-red-200 p-4 rounded-xl">
+                                <h4 class="font-bold text-brand-slate text-xs uppercase mb-2">Formula KSB Lanjutan Akhir</h4>
+                                <p class="font-mono text-sm text-brand-redDark font-bold bg-white p-3 rounded-lg border border-red-100 text-center shadow-sm">
+                                    KSB Lanjutan = Kos Dasar Funder Lanjutan (Diskaun <em>x</em>%) + Kos Overhed (PM &amp; Logistik) + Markup Keuntungan Microlab
+                                </p>
+                            </div>
+                            <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl text-xs space-y-2">
+                                <h4 class="font-bold text-brand-slate uppercase text-[10px] flex items-center gap-1.5"><i class="fa-solid fa-chart-line text-brand-red"></i> Kepatuhan Pelanjutan</h4>
+                                <p class="text-[11px] text-slate-500">Pasukan jualan dilarang sama sekali mengeluarkan sebut harga lanjutan sebelum mendapatkan kelulusan kadar dasar bertulis rasmi daripada pihak Funder.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Cost Analysis Sample -->
+                        <div class="bg-slate-900 text-slate-100 p-6 rounded-xl font-mono text-xs space-y-3 flex flex-col justify-between shadow-lg">
+                            <div>
+                                <h4 class="text-brand-red font-bold text-center border-b border-slate-800 pb-2 mb-4">SIMULASI KOS PELANJUTAN (SEUNIT LAPTOP KELAS A)</h4>
+                                <div class="space-y-2.5">
+                                    <div class="flex justify-between">
+                                        <span>Harga Asal KSB Pelanggan:</span>
+                                        <span class="text-slate-400">RM150.98 / bln</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span>Kadar Baru Lanjutan Funder (Diskaun 20%):</span>
+                                        <span class="text-emerald-400">RM70.66 / bln</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span>Kos Overhed PM &amp; Logistik Microlab:</span>
+                                        <span class="text-slate-400">RM15.00 / bln</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span>Kadar Markup Keuntungan Microlab:</span>
+                                        <span class="text-slate-400">RM45.00 / bln</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="border-t border-slate-800 pt-3 flex justify-between font-bold text-sm mb-3">
+                                    <span class="text-brand-red">KSB Lanjutan Baharu:</span>
+                                    <span class="text-brand-red">RM130.66 / bln</span>
+                                </div>
+                                <div class="bg-slate-850 p-2.5 rounded-lg text-[10px] text-slate-400 leading-relaxed border border-slate-800">
+                                    <i class="fa-solid fa-lightbulb text-amber-400 mr-1"></i> Hasil: Pelanggan menikmati penjimatan ansuran bulanan sebanyak <strong>13.5%</strong> manakala margin bersih Microlab kekal terlindung sepenuhnya.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RISK MANAGEMENT & OPERATING CONTROLS -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 pt-6 border-t border-slate-100 text-xs">
+                        <div class="space-y-3 bg-slate-50 p-5 rounded-xl border border-slate-200">
+                            <h4 class="font-bold text-brand-slate text-sm flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-brand-red"></i> 5.2 Pengurusan Risiko Kontrak Jangka Panjang (60 Bulan)</h4>
+                            <p class="text-slate-600 leading-relaxed">
+                                Kontrak sewaan berdurasi 60 bulan (5 tahun) mendedahkan syarikat kepada peningkatan kos penyelenggaraan perkakasan setelah tamat tempoh waranti standard OEM (lazimnya 3 tahun):
+                            </p>
+                            <ul class="list-disc pl-5 space-y-2 text-slate-500">
+                                <li><strong>Pelanjutan Waranti Mandatori:</strong> Perolehan aset wajib memasukkan kos pelanjutan waranti rasmi OEM sehingga 5 tahun semasa pembelian awal, ATAU kos overhed bulanan bagi tahun ke-4 dan ke-5 dinaikkan secara berkadar berdasarkan analisis jangkaan kadar kerosakan semasa bagi mewujudkan dana kontingensi alat ganti yang dinamik.</li>
+                                <li><strong>Kekerapan PM Ditambah Baik:</strong> Kekerapan pelaksanaan PM bagi tahun ke-4 dan ke-5 diwajibkan meningkat kepada <strong>minimum 2 kali setahun</strong> untuk mengawal kehausan fizikal.</li>
+                            </ul>
+                        </div>
+
+                        <div class="space-y-3 bg-slate-50 p-5 rounded-xl border border-slate-200 flex flex-col justify-between">
+                            <div>
+                                <h4 class="font-bold text-brand-slate text-sm flex items-center gap-1.5"><i class="fa-solid fa-arrows-up-down text-brand-red"></i> 5.3 Peningkatan Unit Pertengahan Tempoh (Scale-Up &amp; Co-Termination)</h4>
+                                <p class="text-slate-600 leading-relaxed">
+                                    Pelanggan dibenarkan menambah unit sewaan pada bila-bila masa sepanjang tempoh berjalan kontrak aktif:
+                                </p>
+                                <ul class="list-disc pl-5 space-y-1 text-slate-500">
+                                    <li>Sekiranya pelanggan memohon penyelarasan tarikh tamat unit tambahan dengan kontrak induk (Co-Termination), kadar KSB unit tambahan wajib dikira semula secara berasingan.</li>
+                                    <li>Disebabkan tempoh sewaan Funder menjadi lebih pendek (mengikut baki bulan kontrak induk), susut nilai bulanan meningkat, sekali gus menjadikan kadar KSB unit tambahan tersebut lebih tinggi berbanding kadar unit sedia ada.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 6.0: MEKANISME PENETAPAN FMV BUYOUT -->
+                <section id="pajakan-fmv" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-calculator text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">6.0 Mekanisme Penetapan FMV Buyout</h2>
+                    </div>
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p class="leading-relaxed">
+                            Bagi model sewaan guna (Lease-to-Use), opsyen pembelian akhir aset tamat tempoh wajib menjalani  audit fizikal bagi menilai keadaan perkakasan. Formula komersial rasmi dikira berasaskan:
+                        </p>
+                        <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 text-center shadow-inner">
+                            <div class="inline-block bg-white px-6 py-4 rounded-xl border border-slate-300 font-mono text-base font-extrabold text-brand-slate shadow-sm">
+                                Harga FMV = (Harga Asal Perkakasan × Peratusan Nilai Baki) × Pengganda Keadaan Fizikal (Gred Multiplier)
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                                <h4 class="font-bold text-brand-slate mb-3">1. Jadual Nilai Baki (Residual Value)</h4>
+                                <p class="text-xs mb-3">Ditentukan mengikut tempoh hayat pelunasan modal aset (Rujukan Jadual E.1 Lampiran):</p>
+                                <ul class="space-y-2 text-xs">
+                                    <li class="flex justify-between border-b pb-1"><span>Laptop Kelas A (3 Tahun sewaan):</span><span class="font-bold">20% RV</span></li>
+                                    <li class="flex justify-between border-b pb-1"><span>Laptop Kelas C (3 Tahun sewaan):</span><span class="font-bold">30% RV</span></li>
+                                </ul>
+                            </div>
+                            <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                                <h4 class="font-bold text-brand-slate mb-3">2. Pengganda Penggredan Fizikal (Multiplier)</h4>
+                                <p class="text-xs mb-3">Ditetapkan oleh penilaian pemeriksaan fizikal juruteknik Microlab (Rujukan Jadual E.2):</p>
+                                <ul class="space-y-2 text-xs">
+                                    <li class="flex justify-between border-b pb-1"><span>Gred A+ (Seperti Baru):</span><span class="font-bold text-emerald-600">Multiplier 1.10</span></li>
+                                    <li class="flex justify-between border-b pb-1"><span>Gred B (Baik / Calar Biasa):</span><span class="font-bold text-blue-600">Multiplier 0.90</span></li>
+                                    <li class="flex justify-between border-b pb-1"><span>Gred D (Gagal / Rosak Teruk):</span><span class="font-bold text-brand-red">Multiplier 0.00 (Return to Vendor)</span></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Example Calculation Panel -->
+                        <div class="bg-brand-slate text-white p-5 rounded-xl shadow-inner space-y-4">
+                            <h4 class="text-xs font-bold text-brand-red uppercase">Analisis Simulasi Senario (Berasaskan Data Kegunaan Sijil FMV)</h4>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs font-mono">
+                                <div class="bg-brand-slateLight p-3.5 rounded-lg border border-slate-800">
+                                    <span class="text-slate-400 font-bold">SENARIO FMV-2026-003:</span>
+                                    <p class="text-xs mt-1 text-white">Acer Aspire AIO (Kelas A)</p>
+                                    <p class="text-[11px] text-slate-400 mt-2">Harga Asal: RM3,199.00<br>Audit: Gred A+ (Like New)<br>Multiplier: 1.10<br>RV: 20%</p>
+                                    <p class="text-sm font-bold text-brand-red mt-2">Harga Akhir: RM704.00</p>
+                                </div>
+                                <div class="bg-brand-slateLight p-3.5 rounded-lg border border-slate-800">
+                                    <span class="text-slate-400 font-bold">SENARIO FMV-2026-004:</span>
+                                    <p class="text-xs mt-1 text-white">Apple iMac (Kelas C)</p>
+                                    <p class="text-[11px] text-slate-400 mt-2">Harga Asal: RM7,808.00<br>Audit: Gred A+ (Like New)<br>Multiplier: 1.10<br>RV: 30%</p>
+                                    <p class="text-sm font-bold text-brand-red mt-2">Harga Akhir: RM2,577.00</p>
+                                </div>
+                                <div class="bg-brand-slateLight p-3.5 rounded-lg border border-slate-800">
+                                    <span class="text-slate-400 font-bold">SENARIO FMV-2026-001:</span>
+                                    <p class="text-xs mt-1 text-white">Acer Swift 3 (Kelas A)</p>
+                                    <p class="text-[11px] text-slate-400 mt-2">Harga Asal: RM3,200.00<br>Audit: Gred D (Gagal Fungsi)<br>Multiplier: 0.00<br>RV: 20%</p>
+                                    <p class="text-sm font-bold text-amber-500 mt-2">Status: Return to Vendor (RM0)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 7.0: STRATEGI SEWAAN KITARAN KEDUA -->
+                <section id="pajakan-kitaran2" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-rotate-left text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">7.0 Strategi Sewaan Kitaran Kedua</h2>
+                    </div>
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p class="leading-relaxed">
+                        Aset-aset sewa guna yang dipulangkan dalam keadaan fizikal yang masih baik (Gred A/B) akan dinilai bagi Portfolio Sewaan Kitaran Kedua (Second-Life Leasing Portfolio). Kos modal asal peranti dikira sebagai RM0 (Sifar CAPEX) kerana telah dilunaskan sepenuhnya (<em>Fully Depreciated</em>) dalam kontrak pertama. </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Left Box -->
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-brand-slate">Struktur Kos &amp; Kadar KSB Baru:</h4>
+                                <p class="text-xs leading-relaxed">
+                                Kadar sewaan kitaran kedua menggunakan Model Tokokan Nilai Sisa (<em>Residual Value-Based Cost-Plus</em>). Kos modal baharu dikira daripada Nilai Buku FMV baki yang diamortisasikan selama baki tempoh kontrak kitaran kedua: </p>
+                                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 font-mono text-xs text-brand-slate font-semibold text-center mb-2">
+                                    KSB Kitaran Kedua = (Nilai Buku FMV / Tempoh Kontrak Kitaran Kedua) + Kos Overhed PM + Kadar Markup Syarikat (Kitaran Kedua)
+                                </div>
+                                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2 text-xs">
+                                    <div class="flex justify-between font-semibold border-b pb-1">
+                                        <span>Contoh A (Laptop Swift - Kelas A):</span>
+                                        <span class="text-brand-red font-bold">RM88.33 / bulan</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-500">
+                                        (Pengiraan: Amortisasi RM53.33 + Overhed PM RM15.00 + Markup RM20.00). Menawarkan penjimatan <strong>41%</strong> daripada kadar asal RM150.00.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Right Box -->
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-brand-slate">Matriks Padanan Kontrak Sewaan Kedua:</h4>
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left text-xs border border-slate-200 rounded-lg">
+                                        <thead>
+                                            <tr class="bg-slate-50 border-b border-slate-200 text-slate-500 font-bold">
+                                                <th class="p-2">Jenis Kontrak</th>
+                                                <th class="p-2">Tempoh</th>
+                                                <th class="p-2">Kriteria Sasaran</th>
+                                                <th class="p-2 text-right">Premium Rate</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="border-b border-slate-100">
+                                                <td class="p-2 font-medium">Kontrak Pendek (Acara)</td>
+                                                <td class="p-2">1 - 3 Month</td>
+                                                <td class="p-2">Event Projects, Pusat Latihan</td>
+                                                <td class="p-2 text-right text-brand-red font-bold">+30% Premium</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="p-2 font-medium">Standard SME</td>
+                                                <td class="p-2">12 Month</td>
+                                                <td class="p-2">Syarikat Pemula, Back-Office</td>
+                                                <td class="p-2 text-right text-emerald-600 font-bold">Standard (RM88.33)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <p class="text-[11px] text-amber-700 bg-amber-50 p-2.5 rounded-xl border border-amber-150 leading-relaxed">
+                                    <i class="fa-solid fa-shield-halved"></i> <strong>Mitigasi Risiko Peranti Usang:</strong> Tahap SLA masa maklum balas dilonggarkan kepada 8 - 24 jam (Standard asal 4 jam) dan zero downtime tidak dijamin sepenuhnya. Unit Gred B/C dari kontrak tamat disimpan sebagai baki penyangga stok (buffer stock) untuk penggantian segera.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SEGMEN B: JUALAN OUTRIGHT & LANGGANAN -->
+                <div class="p-4 bg-brand-slate text-white rounded-xl flex items-center gap-3 shadow-md font-sans">
+                    <span class="px-3 py-1 bg-brand-red text-white text-xs font-black uppercase rounded-md">Segmen B</span>
+                    <h2 class="text-lg font-extrabold tracking-tight">Jualan Terus, Langganan &amp; Senggaraan (Outright &amp; Subscription)</h2>
+                </div>
+
+                <!-- SECTION 8.0: JUALAN TERUS PERKAKASAN -->
+                <section id="jualan-outright" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-cart-shopping text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">8.0 Jualan Terus Perkakasan &amp; Komputer</h2>
+                    </div>
+                    <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+                        <p>
+                            Sebagai alternatif kepada model pajakan jangka panjang, syarikat menyediakan perkhidmatan <strong>Jualan Terus (<em>Outright Purchase</em>)</strong> bagi semua rangkaian peranti komputer (Desktop, Laptop, AIO). Mekanisme pengawalan harga adalah bebas daripada sebarang struktur KSB dan ditadbir mengikut peraturan komersial berikut:
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="border border-slate-100 p-4 bg-slate-50 rounded-xl text-xs">
+                                <h4 class="font-bold text-brand-slate mb-2">Mekanisme Kos &amp; Margin</h4>
+                                <p class="text-slate-500 leading-relaxed">Harga muktamad draf dikira daripada kos <em>Bill of Materials (BOM)</em> pengedar rasmi ditambah dengan tokokan margin keuntungan bersih sasaran sebanyak <strong>10% hingga 15%</strong>.</p>
+                            </div>
+                            <div class="border border-slate-100 p-4 bg-slate-50 rounded-xl text-xs">
+                                <h4 class="font-bold text-brand-slate mb-2">Penghantaran Hak Milik</h4>
+                                <p class="text-slate-500 leading-relaxed">Pemindahan hak milik secara sah akan berlaku serta-merta selepas bayaran penuh 100% dijelaskan oleh pelanggan dan borang penerimaan barang (Delivery Order) disahkan ditandatangani.</p>
+                            </div>
+                            <div class="border border-slate-100 p-4 bg-slate-50 rounded-xl text-xs">
+                                <h4 class="font-bold text-brand-slate mb-2">Had Liabiliti Waranti</h4>
+                                <p class="text-slate-500 leading-relaxed">Waranti diserahkan sepenuhnya kepada <em>OEM Principal</em>. Sokongan teknikal daripada juruteknik Microlab pasca-penghantaran (melebihi 30 hari)  tidak disertakan melainkan pelanggan melanggan SLA berasingan.</p>
+                            </div>
+                        </div>
+
+                        <!-- Leasing vs Outright Comparison Table -->
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 mt-4">
+                            <h4 class="font-bold text-brand-slate text-xs uppercase mb-3 flex items-center gap-2"><i class="fa-solid fa-scale-balanced text-brand-red"></i> Perbandingan Strategik: Pajakan vs Jualan Terus Komputer</h4>
+                            <div class="overflow-x-auto text-xs">
+                                <table class="w-full text-left">
+                                    <thead>
+                                        <tr class="border-b border-slate-300 text-slate-500 font-semibold">
+                                            <th class="py-2">Ciri-Ciri</th>
+                                            <th class="py-2">Sewa Standard (Lease-to-Use)</th>
+                                            <th class="py-2">Jualan Terus (Outright Purchase)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="border-b border-slate-100">
+                                            <td class="py-2 font-medium">Rawatan Aliran Kewangan</td>
+                                            <td class="py-2 text-slate-600">OPEX (Ansuran KSB Bulanan Rendah)</td>
+                                            <td class="py-2 font-semibold text-slate-900">CAPEX (Aliran Modal Keluar Besar Sekaligus)</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-100">
+                                            <td class="py-2 font-medium">Pemilikan Aset Tamat Tempoh</td>
+                                            <td class="py-2 text-slate-600">Dipulangkan / FMV Buyout / Kitaran 2</td>
+                                            <td class="py-2 text-slate-600">Hak Milik Kekal Pelanggan Dari Hari Pertama</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-2 font-medium">Penyelenggaraan &amp; SLA</td>
+                                            <td class="py-2 text-emerald-600 font-semibold">Ditanggung sepenuhnya oleh Microlab (SLA)</td>
+                                            <td class="py-2 text-amber-600">Terhad pada waranti OEM sahaja (As-Is)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 9.0: MODEL PELESENAN PERISIAN & PENYELENGGARAAN -->
+                <section id="jualan-subscription" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-file-code text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">9.0 Model Pelesenan Perisian (Subscription &amp; Perpetual) &amp; Penyelenggaraan</h2>
+                    </div>
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p>
+                            Penyediaan lesen perisian oleh Microlab adalah dibahagikan mengikut dua kaedah utama berdasarkan  pengedar sah (Reseller Partner): Langganan Berulang (Subscription) dan Pembelian Kekal (Perpetual - One-Off).
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Left Panel -->
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-brand-slate flex items-center gap-2"><i class="fa-solid fa-tags text-brand-red"></i> Pengiraan Harga Berasaskan RRP &amp; Spread Margin</h4>
+                                <p class="text-xs leading-relaxed">
+                                    Harga lesen wajib diletakkan pada paras <strong>Harga Pasaran Disyorkan (Recommended Retail Price - RRP)</strong> pembekal. Margin kasar dijana melalui jurang perbezaan antara Harga Pengedar (Reseller Price) dan RRP tersebut (Sasaran: <strong>10% hingga 20%</strong>).
+                                </p>
+                                <div class="bg-slate-50 p-3.5 rounded border border-slate-200 space-y-2">
+                                    <h5 class="font-bold text-xs text-brand-slate">Pembelian Lesen Kekal (Perpetual License - One-off)</h5>
+                                    <p class="text-[11px] leading-relaxed">
+                                        Pelanggan membayar kos lesen sekali sahaja di awal kontrak. Walaupun tiada bayaran berulang tahunan bagi lesen tersebut, yuran Sokongan Penyelenggaraan (PM &amp; CM) atau Software Assurance daripada OEM boleh ditawarkan sebagai yuran tahunan berasingan bagi menampung naik taraf keselamatan siber (security patches).
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Right Panel -->
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-brand-slate flex items-center gap-2"><i class="fa-solid fa-toolbox text-brand-red"></i> Sokongan Penyelenggaraan Pilihan (PM &amp; CM - Optional)</h4>
+                                <p class="text-xs leading-relaxed">
+                                    Setiap perisian (subscription or perpetual) boleh didatangkan bersama pakej bantuan teknikal seperti berikut:
+                                </p>
+                                <ul class="space-y-2 text-xs">
+                                    <li class="bg-red-50/50 p-2.5 rounded border border-red-100">
+                                        <strong>Preventive Maintenance (PM):</strong> Pemeriksaan kesihatan cloud, patching security, audit integriti pangkalan data, dan pemantauan data backup berkala. Dibilkan sebagai <em>Fixed Annual Fee</em> mengikut kadar Man-Day sekiranya dilanggan oleh pelanggan.
+                                    </li>
+                                    <li class="bg-blue-50/50 p-2.5 rounded border border-blue-100">
+                                        <strong>Corrective Maintenance (CM):</strong> Pembaikan pepijat, bantuan siber, pemulihan sistem runtuh, dan troubleshooting kecemasan luar jangka. Distrukturkan secara <em>Block-of-Hours</em> (kuota jam setahun) atau dibilkan mengikut insiden sebagai nilai tambah pilihan.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 10.0: PERKHIDMATAN MANAGED SERVICES -->
+                <section id="managed-services" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-server text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">10.0 Perkhidmatan Managed IT &amp; Managed Software (Managed Services)</h2>
+                    </div>
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p class="leading-relaxed">
+                            Secara amnya, syarikat mengklasifikasikan pakej sokongan  berterusan dan pembelian perisian antarabangsa di bawah kategori Perkhidmatan Diurus (Managed Services). Di bawah portfolio ini, Microlab memainkan peranan aktif dalam memberikan nilai tambah (value-added services) yang komprehensif, dan <strong>tidak  bertindak sebagai ejen perantara pasif sahaja</strong>.
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Starlink & Managed Internet Box -->
+                            <div class="p-5 bg-slate-50 rounded-xl border border-slate-200 flex flex-col justify-between">
+                                <div>
+                                    <h4 class="font-extrabold text-brand-slate text-sm mb-3 flex items-center gap-2">
+                                        <i class="fa-solid fa-globe text-brand-red"></i> 10.1 Perkhidmatan Internet Diurus (Starlink)
+                                    </h4>
+                                    <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                                        Bagi perkhidmatan sambungan internet kritikal seperti langganan satelit Starlink, Microlab bertindak sebagai <strong>pengurus pengebilan (billing administrator)</strong> dan <strong>penyedia sokongan teknikal level pertama (1st level support)</strong>.
+                                    </p>
+                                    <ul class="space-y-2 text-xs text-slate-500 list-disc pl-5 leading-relaxed">
+                                        <li><strong>Mekanisme Caj Pentadbiran:</strong> Syarikat mengenakan caj perkhidmatan sebanyak <strong>RM50.00 hingga RM60.00</strong> bagi setiap bil bulanan.</li>
+                                        <li><strong>Penyerapan Kos Lump-Sum:</strong> Caj pengurusan ini  <strong>diserap (absorbed) sepenuhnya ke dalam harga  bil gabungan bulanan secara lumpsum</strong>.</li>
+                                    </ul>
+                                </div>
+                                <span class="text-[10px] font-mono text-brand-red font-bold mt-4"><i class="fa-solid fa-circle-check"></i> Standard Kos: Diserap secara lumpsum</span>
+                            </div>
+
+                            <!-- Managed Software Services Box -->
+                            <div class="p-5 bg-slate-50 rounded-xl border border-slate-200 flex flex-col justify-between">
+                                <div>
+                                    <h4 class="font-extrabold text-brand-slate text-sm mb-3 flex items-center gap-2">
+                                        <i class="fa-solid fa-credit-card text-brand-red"></i> 10.2 Managed Software (Tanpa Pengedar Tempatan)
+                                    </h4>
+                                    <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                                        Terdapat situasi di mana pelanggan memerlukan perisian khusus yang <strong>tidak mempunyai pengedar rasmi tempatan (local distributor)</strong> di Malaysia. Kekangan utama pelanggan adalah kaedah pembayaran yang hanya menyokong pengunaan kad kredit sahaja.
+                                    </p>
+                                    <ul class="space-y-2 text-xs text-slate-500 list-disc pl-5 leading-relaxed">
+                                        <li><strong>Peranan Microlab:</strong> Syarikat menyediakan kemudahan pengurusan pembayaran bil pelanggan.</li>
+                                        <li><strong>Value-Added Services:</strong> Portfolio ini merangkumi sokongan integrasi tempatan, jaminan konfigurasi keselamatan awal dan penyediaan invois domestik yang mematuhi sistem cukai korporat Malaysia (SST), menjadikannya satu perkhidmatan diurus penuh yang memberi nilai kemudahan yang tinggi kepada pelanggan.</li>
+                                    </ul>
+                                </div>
+                                <span class="text-[10px] font-mono text-emerald-600 font-bold mt-4"><i class="fa-solid fa-lock"></i> Patuh SST &amp; Invois Tempatan</span>
+                            </div>
+                        </div>
+
+                        <!-- Value added core philosophy banner -->
+                        <div class="bg-brand-slate text-white p-4 rounded-xl flex items-start gap-3 shadow-inner">
+                            <i class="fa-solid fa-circle-nodes text-brand-red text-lg mt-0.5"></i>
+                            <div class="text-xs">
+                                <span class="font-bold text-white block mb-1">Ketentuan Komersial Managed IT Services</span>
+                                <p class="text-slate-300 leading-relaxed">
+                                    Sebarang draf Managed Services yang disediakan oleh Microlab harus memastikan integrasi perkhidmatan dalaman (seperti pemantauan uptime, mitigasi gangguan, dan penyelesaian masalah masa-nyata) ditawarkan secara pakej lengkap. Ini membina kredibiliti syarikat sebagai rakan integrasi sistem di pasaran korporat dan GLC Malaysia.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 11.0: KADAR SENGGARAAN & SLA -->
+                <section id="ict-senggaraan" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-toolbox text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">11.0 Polisi Struktur Kadar Penyelenggaraan &amp; Sokongan SLA ICT</h2>
+                    </div>
+                    
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p class="leading-relaxed">
+                            Dokumen ini menetapkan standard julat peratusan kadar tahunan bagi perkhidmatan penyelenggaraan sistem dan perkakasan ICT. Kadar peratusan di bawah dibilkan sebagai Yuran Tahunan (Annual Fee) kontrak penyelenggaraan yang dihitung berdasarkan <strong>Harga Nilai Perolehan Kontrak Asal (Original Equipment/Purchase Value - OEV)</strong>.
+                        </p>
+
+                        <!-- High Risk Warning Box for Server & Data Center -->
+                        <div class="bg-red-50 border-l-4 border-brand-red p-5 rounded-r-xl">
+                            <div class="flex gap-4">
+                                <div class="p-2 bg-red-100 text-brand-red rounded-lg self-start">
+                                    <i class="fa-solid fa-triangle-exclamation text-lg animate-pulse"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-brand-slate text-sm">Penilitian Khusus:  Infrastruktur Pelayan (Server)</h4>
+                                    <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                        Kadar bagi segmen pelayan diletakkan pada julat yang tinggi dan memerlukan ketelitian khusus. Hal ini kerana sebarang kegagalan operasi sistem pusat data (data center) membawa implikasi <strong>risiko kehilangan data yang kritikal (data loss)</strong> serta <strong>gangguan operasi perniagaan yang sangat besar (business downtime)</strong> yang menjejaskan produktiviti institusi korporat atau GLC secara menyeluruh.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 11.2 SLA Matrix Table -->
+                        <div class="space-y-3">
+                            <h4 class="font-extrabold text-brand-slate text-xs uppercase flex items-center gap-1.5"><i class="fa-solid fa-table text-brand-red"></i> Matriks Kadar Mengikut Segmen Produk &amp; Tahap SLA (Peratusan Setahun Dari OEV)</h4>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-left text-xs border border-slate-200 rounded-lg">
+                                    <thead>
+                                        <tr class="bg-slate-900 text-white font-bold">
+                                            <th class="p-3">Segmen Produk ICT</th>
+                                            <th class="p-3">SLA Tahap 1: Asas<br><span class="text-[10px] text-slate-300 font-normal">(8x5 Office Hours, Remote/NBD)</span></th>
+                                            <th class="p-3">SLA Tahap 2: Standard<br><span class="text-[10px] text-slate-300 font-normal">(8x5 Office Hours, On-Site + PM)</span></th>
+                                            <th class="p-3">SLA Tahap 3: Premium<br><span class="text-[10px] text-slate-300 font-normal">(24x7 High Availability, On-Site)</span></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-slate-700">
+                                        <tr class="border-b border-slate-200 hover:bg-slate-50">
+                                            <td class="p-3 font-semibold text-brand-slate bg-slate-50/50">
+                                                Sistem Pelayan (Server Infrastructure)<br><span class="text-[10px] text-slate-400 font-normal">(Tower/Rack Server, SAN/NAS Storage)</span>
+                                            </td>
+                                            <td class="p-3 text-center font-bold text-slate-600">12% - 15%</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate">15% - 18%</td>
+                                            <td class="p-3 text-center font-bold text-brand-red bg-red-50/50">20% - 25%</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200 hover:bg-slate-50">
+                                            <td class="p-3 font-semibold text-brand-slate bg-slate-50/50">
+                                                Perkakasan Rangkaian (Network Equipment)<br><span class="text-[10px] text-slate-400 font-normal">(Switch, Router, Firewall, AP)</span>
+                                            </td>
+                                            <td class="p-3 text-center font-bold text-slate-600">10% - 12%</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate">12% - 15%</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate bg-slate-50/50">18% - 22%</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200 hover:bg-slate-50">
+                                            <td class="p-3 font-semibold text-brand-slate bg-slate-50/50">
+                                                Sistem Keselamatan Fizikal (Door Access)<br><span class="text-[10px] text-slate-400 font-normal">(Biometric, Controller, Maglock)</span>
+                                            </td>
+                                            <td class="p-3 text-center font-bold text-slate-600">10% - 12%</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate">12% - 15%</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate bg-slate-50/50">16% - 20%</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200 hover:bg-slate-50">
+                                            <td class="p-3 font-semibold text-brand-slate bg-slate-50/50">
+                                                Sistem Pengawasan Video (CCTV)<br><span class="text-[10px] text-slate-400 font-normal">(Camera, NVR/DVR, Storage HDD)</span>
+                                            </td>
+                                            <td class="p-3 text-center font-bold text-slate-600">10% - 13%</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate">13% - 17%</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate bg-slate-50/50">18% - 23%</td>
+                                        </tr>
+                                        <tr class="hover:bg-slate-50">
+                                            <td class="p-3 font-semibold text-brand-slate bg-slate-50/50">
+                                                Perisian &amp; Aplikasi (Software / Apps)<br><span class="text-[10px] text-slate-400 font-normal">(Custom Apps, Licensing Renewal)</span>
+                                            </td>
+                                            <td class="p-3 text-center font-bold text-slate-600">15% - 18%</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate">18% - 22%</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate bg-slate-50/50">22% - 25%+</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- 11.3 Spesifikasi Khusus: Server & Storage -->
+                        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-4">
+                            <!-- SLA 1 -->
+                            <div class="border border-slate-200 p-5 rounded-xl bg-slate-50/50 hover:border-brand-slate transition duration-150">
+                                <span class="px-2.5 py-0.5 bg-red-100 text-brand-red text-[11px] font-bold rounded-full">SLA TAHAP 1 (Asas: 12% - 15%)</span>
+                                <h4 class="font-bold text-brand-slate text-sm mt-3 mb-2">Penyelenggaraan Asas Server</h4>
+                                <ul class="space-y-1.5 text-xs text-slate-500 list-disc pl-4">
+                                    <li>Sokongan teknikal atas talian (remote) untuk pemulihan kecemasan OS / Hypervisor (VMware/Hyper-V).</li>
+                                    <li>Penggantian komponen perkakasan yang rosak (seperti RAM, HDD, Power Supply) berasaskan Next Business Day (NBD).</li>
+                                </ul>
+                            </div>
+                            <!-- SLA 2 -->
+                            <div class="border border-slate-200 p-5 rounded-xl bg-slate-50/50 hover:border-brand-slate transition duration-150">
+                                <span class="px-2.5 py-0.5 bg-amber-100 text-amber-800 text-[11px] font-bold rounded-full">SLA TAHAP 2 (Standard: 15% - 18%)</span>
+                                <h4 class="font-bold text-brand-slate text-sm mt-3 mb-2">Penyelenggaraan Standard PM</h4>
+                                <ul class="space-y-1.5 text-xs text-slate-500 list-disc pl-4">
+                                    <li>Pemeriksaan kesihatan fizikal dan log sistem (Health Check &amp; Log Analysis) minimum sekali setahun.</li>
+                                    <li>Pengurusan pemulihan dan konfigurasi semula tatasusunan cakera (RAID configuration &amp; rebuilding).</li>
+                                    <li>Kemas kini pemacu perisian tegar (Driver &amp; Firmware updates) dijadualkan luar waktu pejabat bagi mengelak gangguan.</li>
+                                </ul>
+                            </div>
+                            <!-- SLA 3 -->
+                            <div class="border border-brand-red/30 p-5 rounded-xl bg-red-50/10 hover:border-brand-red transition duration-150">
+                                <span class="px-2.5 py-0.5 bg-blue-100 text-blue-800 text-[11px] font-bold rounded-full">SLA TAHAP 3 (Premium: 20% - 25%)</span>
+                                <h4 class="font-bold text-brand-slate text-sm mt-3 mb-2">High Availability &amp; Proaktif</h4>
+                                <ul class="space-y-1.5 text-xs text-slate-500 list-disc pl-4">
+                                    <li>Masa tindak balas kritikal di tapak (Maksimum 2 - 4 jam untuk ketibaan juruteknik bersama perkakasan ganti).</li>
+                                    <li>Pemantauan prestasi proaktif 24/7 (Sistem amaran automatik kegagalan hardware / suhu bilik pelayan).</li>
+                                    <li>Penyediaan stok komponen sandaran kritikal (<em>Critical Spare Parts</em>) di tapak atau gudang terdekat.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 11.4 Definisi SLA Umum -->
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
+                            <h4 class="font-bold text-brand-slate text-xs uppercase mb-3"><i class="fa-solid fa-clock-rotate-left"></i> 11.4 Definisi Terma SLA &amp; Masa Tindak Balas Umum</h4>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-slate-500">
+                                <div class="space-y-2">
+                                    <span class="font-bold text-brand-slate flex items-center gap-1.5 text-sm"><i class="fa-solid fa-circle text-red-500 text-[8px]"></i> SLA Tahap 1: Asas (Basic)</span>
+                                    <p class="leading-relaxed">
+                                        <strong>Waktu Operasi:</strong> 8:00 AM – 5:00 PM (Hari Bekerja Sahaja).<br>
+                                        <strong>Sokongan:</strong> Atas talian sahaja (Helpdesk, Email, Remote Desktop).<br>
+                                        <strong>Masa Respon:</strong> Di bawah 4 jam untuk aduan.<br>
+                                        <strong>Masa Selesai:</strong> Next Business Day (NBD) atau pembaikan di pusat servis (Return to Base).
+                                    </p>
+                                </div>
+                                <div class="space-y-2 border-t md:border-t-0 md:border-l md:border-r border-slate-200 pt-4 md:pt-0 md:px-4">
+                                    <span class="font-bold text-brand-slate flex items-center gap-1.5 text-sm"><i class="fa-solid fa-circle text-amber-500 text-[8px]"></i> SLA Tahap 2: Standard (Syor Komersial)</span>
+                                    <p class="leading-relaxed">
+                                        <strong>Waktu Operasi:</strong> 8:00 AM – 5:00 PM (Hari Bekerja Sahaja).<br>
+                                        <strong>Sokongan:</strong> Gabungan sokongan Remote dan Kehadiran di Tapak (On-Site Support).<br>
+                                        <strong>Masa Respon:</strong> Di bawah 2 jam untuk kes kritikal.<br>
+                                        <strong>PM Berkala:</strong> Penyelenggaraan Pencegahan (2 kali atau 4 kali setahun) merangkumi pembersihan fizikal dan firmware patch.
+                                    </p>
+                                </div>
+                                <div class="space-y-2 border-t md:border-t-0 pt-4 md:pt-0">
+                                    <span class="font-bold text-brand-slate flex items-center gap-1.5 text-sm"><i class="fa-solid fa-circle text-blue-500 text-[8px]"></i> SLA Tahap 3: Premium (Kritikal)</span>
+                                    <p class="leading-relaxed">
+                                        <strong>Waktu Operasi:</strong> 24 Jam Sehari, 7 Hari Seminggu (Termasuk Cuti Umum).<br>
+                                        <strong>Sokongan:</strong> Talian hotline kecemasan khusus, pemantauan proaktif, dan kehadiran tapak mandatori.<br>
+                                        <strong>Masa Respon:</strong> Bawah 30 minit (Remote), On-site dalam 2-4 jam bersama komponen.<br>
+                                        <strong>Ketersediaan:</strong> Unit pinjaman backup disediakan serta-merta jika peranti utama lumpuh.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 11.5 Standard Exclusion Clauses -->
+                        <div class="bg-slate-900 text-slate-300 p-5 rounded-xl">
+                            <h4 class="text-brand-red font-bold text-xs uppercase mb-3"><i class="fa-solid fa-ban"></i> 11.5 Klausa Pengecualian Standard (Exclusion Clauses)</h4>
+                            <p class="text-[11px] text-slate-400 mb-3">Kadar standard peratusan tahunan di atas TIDAK merangkumi kos-kos berikut (perlu dibilkan secara caj ad-hoc berasingan):</p>
+                            <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                                <li class="bg-slate-800 p-3 rounded border border-slate-700 leading-relaxed">
+                                    <strong>A. Bencana &amp; Alam Sekitar:</strong> Kerosakan akibat bencana alam, kilat/petir (surge/lightning damage), kebakaran, atau kegagalan sistem penghawa dingin bilik pelayan.
+                                </li>
+                                <li class="bg-slate-800 p-3 rounded border border-slate-700 leading-relaxed">
+                                    <strong>B. Pemindahan &amp; Migrasi:</strong> Kerja-kerja migrasi data berskala besar (Data Migration) atau aktiviti fizikal penempatan semula pusat data (Data Center Relocation).
+                                </li>
+                                <li class="bg-slate-800 p-3 rounded border border-slate-700 leading-relaxed">
+                                    <strong>C. Pelesenan Pihak Ketiga:</strong> Kos pembaharuan lesen perisian pengoperasian atau virtualisasi pihak ketiga (seperti Microsoft Windows Server, RedHat, VMware) melainkan dinyatakan sebaliknya.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SEGMEN C: PERKHIDMATAN SOKONGAN & INTEGRASI -->
+                <div class="p-4 bg-brand-slate text-white rounded-xl flex items-center gap-3 shadow-md font-sans">
+                    <span class="px-3 py-1 bg-brand-red text-white text-xs font-black uppercase rounded-md">Segmen C</span>
+                    <h2 class="text-lg font-extrabold tracking-tight">Perkhidmatan Sokongan &amp; Integrasi (Services, Cabling, CCTV &amp; Door Access)</h2>
+                </div>
+
+                <!-- SECTION 12.0: PERKHIDMATAN PEMASANGAN INTEGRASI -->
+                <section id="servis-integrasi" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-screwdriver-wrench text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">12.0 Perkhidmatan Pembekalan Berserta Pemasangan (Termasuk CCTV &amp; Door Access)</h2>
+                    </div>
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p class="leading-relaxed">
+                            Caj profesional untuk  perkakasan, reka bentuk topologi keselamatan, konfigurasi Server, penarikan kabel (Cat6 / Fiber Optic), serta pemasangan sistem keselamatan fizikal (CCTV &amp; Door Access) dikira secara telus berdasarkan pengiraan <strong>Kadar Man-Day (Man-Day Rate)</strong> berpandukan kelayakan teknikal (Rujukan Jadual F).
+                        </p>
+                        
+                        <!-- CCTV and Door Access Pricing Logic -->
+                        <div class="bg-red-50/40 p-5 rounded-xl border border-red-100">
+                            <h4 class="font-extrabold text-brand-slate text-xs uppercase mb-3 flex items-center gap-2 text-brand-red"><i class="fa-solid fa-shield-halved"></i> Struktur Harga Pemasangan Sistem Keselamatan (CCTV &amp; Door Access)</h4>
+                            <p class="text-xs leading-relaxed text-slate-700 mb-3">
+                                Bagi projek membekal dan memasang peranti CCTV dan Sistem Akses Pintu (Door Access), sebut harga mestilah dipecahkan secara telus mengikut komponen-komponen utama berikut untuk mengelakkan risiko "<em>under-quoting</em>":
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                                <div class="bg-white p-3.5 rounded-lg shadow-sm border border-slate-100 leading-relaxed">
+                                    <span class="font-bold text-brand-slate block mb-1">A. Kos Alat Peranti (BOM)</span>
+                                    Kos perkakasan fizikal (Kamera CCTV, unit NVR, HDD Storages, electromagnetic lock (EM Lock), Biometric/Card Reader, Exit Button) ditambah mark-up 10% - 15%.
+                                </div>
+                                <div class="bg-white p-3.5 rounded-lg shadow-sm border border-slate-100 leading-relaxed">
+                                    <span class="font-bold text-brand-slate block mb-1">B. Bahan Pengkabelan &amp; Aksesori</span>
+                                    Kos kabel Cat6/UTP, PVC conduit, casing trunking, kotak junction box, dan power supply distribution box dikira mengikut anggaran meter / point pemasangan.
+                                </div>
+                                <div class="bg-white p-3.5 rounded-lg shadow-sm border border-slate-100 leading-relaxed">
+                                    <span class="font-bold text-brand-slate block mb-1">C. Upah Penalaan &amp; Commissioning</span>
+                                    Caj Man-Day juruteknik untuk penetapan sudut visual kamera, konfigurasi rakaman NVR (contoh: setup kitaran rakaman 30 hari), pendaftaran pangkalan data cap jari/kad staf dan pengujian sistem.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 text-xs">
+                                <h4 class="font-bold text-brand-slate mb-2">1. Waktu Operasi &amp; Caj Kerja Malam</h4>
+                                <p class="text-slate-500 leading-relaxed">Caj standard adalah berdasarkan waktu pejabat (9.00 pagi - 6.00 petang). Sebarang kerja malam, hujung minggu, atau cuti umum atas arahan pelanggan (seperti kerja penebukan siling dan pasang EM lock luar waktu pejabat) akan dikenakan caj premium Man-Day tambahan.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 text-xs">
+                                <h4 class="font-bold text-brand-slate mb-2">2. Arahan Kerja Tambahan (VO)</h4>
+                                <p class="text-slate-500 leading-relaxed">Permintaan penambahan titik kamera, peranti pembaca tambahan, atau titik kabel (point) di luar sempadan draf SOW asal akan diasingkan di bawah sebut harga <em>Variation Order</em> (VO) baharu. Kerja-kerja fizikal tambahan tidak boleh dimulakan tanpa kelulusan bertulis rasmi VO.</p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100 text-xs">
+                                <h4 class="font-bold text-brand-slate mb-2">3. Pengecualian Liabiliti Sivil</h4>
+                                <p class="text-slate-500 leading-relaxed">Microlab tidak akan bertanggungjawab ke atas kerosakan estetik minor (seperti baki retakan dinding batu halus ketika penebukan laluan trunking atau pemasangan pintu kaca untuk sistem akses) sekiranya laluan tersebut telah diperiksa bersama dan diluluskan secara bertulis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 13.0: INTEGRASI SISTEM & SUMBER LUAR (OUTSOURCE) -->
+                <section id="servis-outsource" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-handshake text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">13.0 Pengurusan Sub-Kontraktor &amp; Kerja Outsource (Subject Matter Experts)</h2>
+                    </div>
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p class="leading-relaxed">
+                        Sebagai sebuah syarikat penyedia solusi dan System/Solution Integrator (SI), Microlab sering ditugaskan untuk menguruskan projek yang komprehensif. Dalam keadaan di mana terdapat skop kerja khusus yang berada di luar had kemampuan teknikal atau peralatan dalaman syarikat (<em>out of core competency</em>), pelantikan pihak ketiga atau <em>Subject Matter Expert (SME)</em> luar adalah dibenarkan. </p>
+
+                        <!-- Markup Rules & Percentage Card -->
+                        <div class="bg-slate-900 text-slate-100 p-6 rounded-xl font-mono">
+                            <h4 class="text-brand-red font-bold text-sm uppercase mb-3 flex items-center gap-2">
+                                <i class="fa-solid fa-percent"></i> Formula Sebut Harga Rakan Kongsi (Outsource SI)
+                            </h4>
+                            <div class="bg-slate-800 p-4 rounded-lg border border-slate-700 text-center mb-4">
+                                <p class="text-xs text-slate-400">Pengebilan Akhir kepada Pelanggan:</p>
+                                <p class="text-lg font-bold text-emerald-400 mt-1">Harga Jualan = Sebut Harga Rakan Outsource + Kadar Keuntungan (10%-20%)</p>
+                            </div>
+                            <p class="text-[11px] leading-relaxed text-slate-300">&nbsp;</p>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
+                            <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                                <h4 class="font-bold text-brand-slate mb-3 flex items-center gap-2"><i class="fa-solid fa-diagram-project text-brand-red"></i> 1. Contoh Kerja Berisiko Tinggi / Kritikal</h4>
+                                <p class="text-xs leading-relaxed text-slate-500 mb-2">Kerja-kerja teknikal yang lazimnya diserahkan kepada rakan kongsi SME meliputi:</p>
+                                <ul class="list-disc pl-5 text-xs text-slate-600 space-y-1">
+                                    <li><strong>Penarikan Fiber Optic Kritikal:</strong> Laluan bawah tanah (trenching/HDD), laluan tiang voltan tinggi, atau rentasan lebuh raya berpermit.</li>
+                                    <li><strong>Infrastruktur Tenaga Solar:</strong> Pemasangan panel solar di atas bumbung bangunan bertingkat tinggi atau tapak solar berpusat yang memerlukan kelayakan berlesen.</li>
+                                    <li><strong>Struktur Sivil Berat:</strong> Pemasangan tiang menara telekomunikasi (pole), penyediaan tapak konkrit, atau penyejuk beku server industri.</li>
+                                </ul>
+                            </div>
+                            <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 flex flex-col justify-between">
+                                <div>
+                                    <h4 class="font-bold text-brand-slate mb-3 flex items-center gap-2"><i class="fa-solid fa-list-check text-brand-red"></i> 2. Justifikasi Pengenaan Tokokan (Markup SI)</h4>
+                                    <p class="text-xs leading-relaxed text-slate-500 mb-3">Kadar 10% hingga 20% yang dikenakan bertujuan menampung overhed perkhidmatan integrasi Microlab:</p>
+                                    <ul class="space-y-1.5 text-xs text-slate-600">
+                                        <li><i class="fa-solid fa-shield text-brand-red mr-1"></i> <strong>Penerimaan Risiko Komersial:</strong> Microlab menanggung liabiliti penuh kontrak dan SLA utama terhadap pelanggan utama.</li>
+                                        <li><i class="fa-solid fa-user-tie text-brand-red mr-1"></i> <strong>Penyeliaan Projek (PMO):</strong> Kos tugasan Project Manager (PM) untuk pemantauan tapak dan pematuhan standard kualiti.</li>
+                                        <li><i class="fa-solid fa-grip text-brand-red mr-1"></i> <strong>Penyepaduan Penyelesaian (SI):</strong> Menyatukan hasil kerja fizikal sub-kontraktor dengan sistem pelaporan/dashboard utama Microlab.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mitigate Risk Sub-contractor -->
+                        <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-xl text-xs leading-relaxed text-slate-700">
+                            <h4 class="font-bold text-amber-800 mb-1"><i class="fa-solid fa-triangle-exclamation"></i> Syarat Mandatori Pelantikan Rakan Outsource:</h4>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li><strong>Perjanjian Berturut-turut (Back-to-Back Contract):</strong> Rakan kongsi outsource wajib menandatangani surat persetujuan menanggung SLA dan penalti kelewatan yang setara dengan klausa kontrak pelanggan utama.</li>
+                                <li><strong>Wang Pegangan DLP (Retention Sum):</strong> Syarikat berhak menahan sebanyak 5% hingga 10% daripada jumlah nilai kontrak sub-kontraktor dalam fasa Tempoh Liabiliti Kecacatan (Defect Liability Period - DLP) selama 6 hingga 12 bulan bagi menjamin kualiti kerja.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 14.0: PERKHIDMATAN PENILAIAN AD-HOC & DIAGNOSTIK KEROSAKAN -->
+                <section id="servis-diagnostik" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-stethoscope text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">14.0 Perkhidmatan Diagnostik Ad-Hoc</h2>
+                    </div>
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p class="leading-relaxed">
+                            Permintaan ad-hoc pemeriksaan bagi kerosakan mengejut sistem rangkaian, server, CCTV, sistem akses atau peranti akhir pelanggan akan dikenakan Caj Penilaian Tetap (Flat Diagnostic Fee) mengikut zon kawasan bagi mengelakkan kerugian jam kerja dan pengangkutan juruteknik.
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Policy Flow -->
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-brand-slate">Syarat Pelepasan &amp; Rebat Caj Penilaian:</h4>
+                                <p class="text-xs leading-relaxed">
+                                Caj penilaian yang dikenakan di awal fasa aduan boleh diuruskan mengikut dua (2) opsyen kelulusan bagi meningkatkan kadar penutupan jualan pembaikan (<em>sales conversion rate</em>): </p>
+                                <div class="p-4 bg-emerald-50 text-emerald-800 rounded-xl border border-emerald-150 text-xs leading-relaxed">
+                                    <strong>Opsyen A (Rebat 100%):</strong> Sekiranya pelanggan bersetuju untuk meneruskan pembelian komponen alat ganti dan upah pemasangan yang dicadangkan, Caj Penilaian Tetap tersebut akan <strong>diserap sepenuhnya (rebat 100%)</strong> ke dalam bil keseluruhan projek.
+                                </div>
+                                <div class="p-4 bg-amber-50 text-amber-800 rounded-xl border border-amber-150 text-xs leading-relaxed">
+                                    <strong>Opsyen B (Bayaran Penuh):</strong> Sekiranya pelanggan memilih untuk membatalkan proses baik pulih, pelanggan <strong>wajib membayar penuh</strong> kos diagnostik tersebut sebagai caj penilaian teknikal fizikal.
+                                </div>
+                            </div>
+                            
+                            <!-- Rate Card Table -->
+                            <div class="space-y-4 bg-slate-50 p-5 rounded-xl border border-slate-200">
+                                <h4 class="font-bold text-brand-slate">Kadar Asas Caj Diagnostik (Flat Fee):</h4>
+                                <p class="text-[11px] text-slate-500 leading-relaxed">Caj merangkumi kos mobilisasi pengangkutan dan jam diagnosis teknikal (minimum 0.5 Man-Day):</p>
+                                <div class="space-y-2 text-xs">
+                                    <div class="flex justify-between border-b pb-1">
+                                        <span class="font-medium text-slate-700">Diagnosis Laptop / PC Standard:</span>
+                                        <span class="font-bold text-brand-slate">RM150.00 / peranti</span>
+                                    </div>
+                                    <div class="flex justify-between border-b pb-1">
+                                        <span class="font-medium text-slate-700">Diagnosis Server / Rangkaian / CCTV Komersial:</span>
+                                        <span class="font-bold text-brand-slate">RM400.00 / peranti</span>
+                                    </div>
+                                    <div class="flex justify-between pb-1">
+                                        <span class="font-medium text-slate-700">Diagnosis Firewall / Rangkaian Enterprise / Akses Pintu:</span>
+                                        <span class="font-bold text-brand-slate">RM600.00 / peranti</span>
+                                    </div>
+                                </div>
+                                <p class="text-[10px] text-slate-400 italic">
+                                    *Nota: Harga tidak termasuk kos pembekalan komponen alat ganti gantian yang dikenal pasti rosak.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CONTROL, RISK & CORPORATE CONTROLS -->
+                <div class="p-4 bg-brand-slate text-white rounded-xl flex items-center gap-3 shadow-md font-sans">
+                    <span class="px-3 py-1 bg-brand-red text-white text-xs font-black uppercase rounded-md">Kawalan</span>
+                    <h2 class="text-lg font-extrabold tracking-tight">Kawalan Risiko Kewangan &amp; Had Kuasa Kelulusan</h2>
+                </div>
+
+                <!-- SECTION 15.0: POLISI DISKAUN & HAD KUASA KELULUSAN (LOA) -->
+                <section id="kawalan-diskaun" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-tags text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">15.0 Polisi Diskaun &amp; Had Kuasa Kelulusan (LOA)</h2>
+                    </div>
+                    <div class="space-y-6 text-sm text-slate-600">
+                        <p class="leading-relaxed">
+                            Bagi mengekalkan had perlindungan margin keuntungan, sebarang draf tawaran pengurangan harga atau diskaun budi bicara mestilah mematuhi Carta Matriks Kelulusan (Limit of Authority - LOA) secara bertulis:
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Table 1: LOA Approvals -->
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-brand-slate text-xs uppercase text-brand-red">Matriks Had Kuasa Kelulusan (LOA)</h4>
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left text-xs border border-slate-200 rounded-lg">
+                                        <thead>
+                                            <tr class="bg-slate-50 border-b border-slate-200 text-slate-500 font-bold">
+                                                <th class="p-3">Kadar Diskaun</th>
+                                                <th class="p-3">Pihak Melulus</th>
+                                                <th class="p-3">Syarat Wajib</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="border-b border-slate-100">
+                                                <td class="p-3 font-semibold text-slate-900">0% (Standard)</td>
+                                                <td class="p-3">Eksekutif Jualan</td>
+                                                <td class="p-3 text-slate-500">Guna harga standard draf.</td>
+                                            </tr>
+                                            <tr class="border-b border-slate-100">
+                                                <td class="p-3 font-semibold text-brand-slate">&gt; 0% - 5%</td>
+                                                <td class="p-3">Pengurus / Ketua Unit</td>
+                                                <td class="p-3 text-slate-500">Sebut harga bertulis pesaing.</td>
+                                            </tr>
+                                            <tr class="border-b border-slate-100">
+                                                <td class="p-3 font-semibold text-slate-900">&gt; 5% - 15%</td>
+                                                <td class="p-3">Ketua Pegawai Eksekutif Kumpulan</td>
+                                                <td class="p-3 text-slate-500">Kertas Justifikasi Komersial.</td>
+                                            </tr>
+                                            <tr class="border-b border-slate-100">
+                                                <td class="p-3 font-semibold text-brand-red">&gt; 15% - 25%</td>
+                                                <td class="p-3">Lembaga Pengarah (BOD)</td>
+                                                <td class="p-3 text-slate-500">Kerjasama strategik / Projek rintis.</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            
+                            <!-- Table 2: Volume Discount -->
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-brand-slate text-xs uppercase text-brand-red">Diskaun Pembelian Kelompok (Volume Purchase)</h4>
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left text-xs border border-slate-200 rounded-lg">
+                                        <thead>
+                                            <tr class="bg-slate-50 border-b border-slate-200 text-slate-500 font-bold">
+                                                <th class="p-3">Tier</th>
+                                                <th class="p-3">Jumlah Unit (Satu Kontrak)</th>
+                                                <th class="p-3">Potongan Harga</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="border-b border-slate-100">
+                                                <td class="p-3 font-semibold">Tier 1 (Standard)</td>
+                                                <td class="p-3">1 - 49 Unit</td>
+                                                <td class="p-3 text-slate-500 font-bold">0% (Harga Senarai)</td>
+                                            </tr>
+                                            <tr class="border-b border-slate-100">
+                                                <td class="p-3 font-semibold text-blue-600">Tier 2 (Bronze)</td>
+                                                <td class="p-3">50 - 199 Unit</td>
+                                                <td class="p-3 text-slate-900 font-bold">3.0% Potongan (KSB Perkakasan)</td>
+                                            </tr>
+                                            <tr class="border-b border-slate-100 text-brand-red">
+                                                <td class="p-3 font-semibold text-brand-red">Tier 3 (Silver / Gold)</td>
+                                                <td class="p-3">200+ Unit</td>
+                                                <td class="p-3 text-slate-900 font-bold">5.0% - 7.0% Potongan / Percuma Buffer Upgrade</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Discount Rule Caveat -->
+                        <div class="bg-red-50 border-l-4 border-brand-red p-4 rounded-r-xl text-xs leading-relaxed text-slate-700">
+                            <h4 class="font-bold text-brand-redDark mb-1">Had Perlindungan Komersial (<em>Discount Safeguards</em>):</h4>
+                            <ul class="list-disc pl-5 space-y-1.5">
+                                <li><strong>Had Lantai Margin:</strong> Sebarang pemberian kombinasi diskaun kelompok dilarang keras menolak unjuran margin profit bersih di bawah paras <strong>12% p.a.</strong> bagi sewaan dan <strong>8%</strong> bagi pembelian terus.</li>
+                                <li><strong>Pengecualian Mutlak:</strong> Komponen kos upah pemasangan kabel, diagnostics ad-hoc, yuran  duti setem dan insurans All-Risks  <strong>tidak boleh dilaraskan dengan sebarang diskaun (0% diskaun)</strong>.</li>
+                                <li><strong>Larangan Tindanan:</strong> Potongan diskaun kelompok (Volume) dilarang sama sekali ditindan dengan diskaun budi bicara hubungan perniagaan melainkan disahkan khusus oleh Ketua Pegawai Eksekutif Kumpulan secara bertulis.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 16.0: PELUPUSAN ASET TAMAT TEMPOH & CSR -->
+                <section id="pelupusan-aset" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-trash-can text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">16.0 Pelupusan Aset Tamat Tempoh &amp; CSR</h2>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-600 leading-relaxed">
+                        <div class="space-y-4">
+                            <h4 class="font-bold text-brand-slate">1. Saluran Pelupusan &amp; Pengoptimuman Hasil:</h4>
+                            <p class="text-xs leading-relaxed">
+                            Aset yang telah melalui tempoh susut nilai penuh dan tidak dimasukkan ke dalam portfolio sewaan kitaran kedua, akan dilupuskan melalui mekanisme penjanaan nilai sekunder (<em>secondary value creation</em>): </p>
+                            <ul class="list-disc pl-5 text-xs space-y-2 leading-relaxed">
+                                <li><strong>Skim Pembelian Kakitangan (<em>Staff Purchase Scheme</em>):</strong> Tawaran jualan  Gred A+/A kepada warga kerja kumpulan PIRSB. Harga wajib disandarkan kepada nilai Sijil Penilaian FMV bagi mengelak isu cukai faedah berupa barangan (Benefit-in-Kind) oleh LHDN. Kakitangan dihadkan kepada 1-2 unit sebulan dengan pilihan:
+                                    <ul class="list-none pl-3 text-[11px] text-slate-500 space-y-1 mt-1">
+                                      <li>* Pilihan A (Flat FMV): Penyingkiran pengganda premium Gred A+ (tanpa 1.1x multiplier).</li>
+                                        <li>* Pilihan B (Rebat Kebajikan): Diskaun kebajikan terus 10% hingga 15% ke atas nilai FMV akhir.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Sumbangan CSR:</strong> Menyerahkan unit peranti yang telah dibaik pulih separa kepada sekolah bantuan, NGO kebajikan atau pusat komuniti luar bandar untuk kegunaan aktiviti digital.</li>
+                                <li><strong>Tender Pukal Refurbisher (ITAD):</strong> Menjual lot unit baki (termasuk unit Gred C/D) secara jualan tender RFQ terbuka kepada rakan pengurusan ITAD berlesen syarikat.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-4">
+                            <h4 class="font-bold text-brand-slate text-xs uppercase text-brand-red">Syarat Pematuhan Keselamatan &amp; Operasi</h4>
+                            <ul class="space-y-3 text-xs leading-relaxed">
+                                <li class="flex items-start gap-2.5">
+                                    <i class="fa-solid fa-shield text-brand-red mt-0.5"></i>
+                                    <span><strong>Pembersihan Data Selamat (Sanitasi):</strong> Semua cakera storan (termasuk cakera pelayan &amp; storan rakaman CCTV NVR) wajib disanitasi-data mengikut piawaian standard keselamatan DoD 5220.22-M (Secure Wipe) secara rasmi sebelum dipindahkan hak milik.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i class="fa-solid fa-tag text-brand-red mt-0.5"></i>
+                                    <span><strong>Penyingkiran Jenama (De-branding):</strong> Segala pelekat kod aset, tag logistik dan logo korporat Microlab wajib ditanggalkan sepenuhnya bagi melindungi integriti syarikat.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i class="fa-solid fa-file-invoice-dollar text-brand-red mt-0.5"></i>
+                                    <span><strong>Jualan As-Is, Where-Is:</strong> Invois jualan kakitangan dan pihak luar wajib menyatakan terma pelepasan waranti penuh (tiada waranti lanjutan pasca-jualan).</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <i class="fa-solid fa-leaf text-brand-red mt-0.5"></i>
+                                    <span><strong>Kitar Semula Hijau (ESG):</strong> Aset rosak tegar (Gred D) wajib diserahkan kepada kontraktor kitar semula sisa elektronik (e-waste) berlesen Jabatan Alam Sekitar (JAS).</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 17.0: INSURANS, LIABILITI & PENGURUSAN RISIKO -->
+                <section id="insurans-risiko" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-shield-halved text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">17.0 Insurans, Liabiliti &amp; Pengurusan Risiko</h2>
+                    </div>
+                    <div class="space-y-4 text-sm text-slate-600 leading-relaxed">
+                        <p>
+                        Setiap unit perkakasan pajakan diwajibkan dilindungi di bawah perlindungan insurans <em>Equipment All-Risks</em> yang ditanggung oleh Funder di dalam premium bulanan pajakan standard syarikat. </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <h4 class="font-bold text-brand-slate text-xs uppercase mb-2">Skop Perlindungan Standard</h4>
+                                <p class="text-xs text-slate-500 leading-relaxed">
+                                Meliputi kerosakan akibat bencana alam (kilat/kebakaran) dan kes kecurian yang dibuktikan dengan kes pematuhan pecah masuk fizikal premis yang jelas (<em>forcible entry</em>). </p>
+                            </div>
+                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <h4 class="font-bold text-brand-slate text-xs uppercase mb-2">Penolakan Tuntutan &amp; Had Liabiliti</h4>
+                                <p class="text-xs text-slate-500 leading-relaxed">
+                                Tuntutan ditolak sepenuhnya bagi kes kecuaian melampau (<em>gross negligence</em> seperti tumpahan air minuman, meninggalkan laptop tanpa pengawasan di dalam kereta) yang wajib ditanggung penuh oleh pelanggan. </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 18.0: LAMPIRAN JADUAL KADAR POLISI -->
+                <section id="lampiran" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 scroll-mt-6">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 bg-red-50 rounded-lg text-brand-red">
+                            <i class="fa-solid fa-table-list text-xl"></i>
+                        </div>
+                        <h2 class="text-xl font-bold text-brand-slate">18.0 Lampiran Jadual Kadar Komersial</h2>
+                    </div>
+                    
+                    <div class="space-y-8 text-sm">
+                        <!-- Appendix E.1 -->
+                        <div class="space-y-3">
+                            <h4 class="font-extrabold text-brand-slate flex items-center gap-2 text-base"><span class="bg-brand-red text-white text-xs px-2 py-0.5 rounded">Jadual E.1</span> Jadual Nilai Baki Aset (<em>Residual Value Schedule</em>)</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Peratusan dikira daripada nilai pembelian asal perkakasan berasaskan fasa kontrak matang sewaan guna (<em>Lease-to-Use</em>):</p>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-left text-xs border border-slate-200 rounded-lg">
+                                    <thead>
+                                        <tr class="bg-slate-900 text-white font-bold">
+                                            <th class="p-3">Kelas Aset</th>
+                                            <th class="p-3">Kategori Perkakasan</th>
+                                            <th class="p-3 text-center">2 Tahun (24 Bln)</th>
+                                            <th class="p-3 text-center">3 Tahun (36 Bln)*</th>
+                                            <th class="p-3 text-center">4 Tahun (48 Bln)</th>
+                                            <th class="p-3 text-center">5 Tahun (60 Bln)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-slate-700">
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-semibold">Kelas A</td>
+                                            <td class="p-3">Standard Desktop / Laptop</td>
+                                            <td class="p-3 text-center">35%</td>
+                                            <td class="p-3 text-center font-bold text-brand-red bg-red-50">20%</td>
+                                            <td class="p-3 text-center">10%</td>
+                                            <td class="p-3 text-center">5%</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-semibold">Kelas B</td>
+                                            <td class="p-3">Engineering Workstation</td>
+                                            <td class="p-3 text-center">40%</td>
+                                            <td class="p-3 text-center font-bold text-brand-red bg-red-50">25%</td>
+                                            <td class="p-3 text-center">15%</td>
+                                            <td class="p-3 text-center">10%</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-semibold">Kelas C</td>
+                                            <td class="p-3">Premium / High-End Laptop / AIO</td>
+                                            <td class="p-3 text-center">45%</td>
+                                            <td class="p-3 text-center font-bold text-brand-red bg-red-50">30%</td>
+                                            <td class="p-3 text-center">20%</td>
+                                            <td class="p-3 text-center">10%</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-semibold">Kelas D</td>
+                                            <td class="p-3">Monitor &amp; Periferal Sokongan</td>
+                                            <td class="p-3 text-center">30%</td>
+                                            <td class="p-3 text-center font-bold text-brand-red bg-red-50">20%</td>
+                                            <td class="p-3 text-center">5%</td>
+                                            <td class="p-3 text-center">0%</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p class="text-[10px] text-slate-400 italic leading-relaxed">*Nota: Kadar baki nilai 3 Tahun merupakan tanda aras piawaian sewaan pasaran industri ICT Malaysia.</p>
+                        </div>
+
+                        <!-- Appendix E.2 -->
+                        <div class="space-y-3">
+                            <h4 class="font-extrabold text-brand-slate flex items-center gap-2 text-base"><span class="bg-brand-red text-white text-xs px-2 py-0.5 rounded">Jadual E.2</span> Matriks Penggredan Fizikal (Condition Grading Matrix)</h4>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-left text-xs border border-slate-200 rounded-lg">
+                                    <thead>
+                                        <tr class="bg-slate-900 text-white font-bold">
+                                            <th class="p-3">Gred</th>
+                                            <th class="p-3">Keadaan Fizikal</th>
+                                            <th class="p-3">Kriteria Penilaian Utama</th>
+                                            <th class="p-3 text-right">Pengganda (Multiplier)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-slate-700">
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-bold text-emerald-600">A+</td>
+                                            <td class="p-3 font-medium">Cemerlang (Like New)</td>
+                                            <td class="p-3">Tiada calar, baki hayat bateri melebihi 90%, tiada sebarang kecacatan fungsi.</td>
+                                            <td class="p-3 text-right font-bold text-emerald-600">1.10</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-bold text-teal-600">A</td>
+                                            <td class="p-3 font-medium">Sangat Baik (Excellent)</td>
+                                            <td class="p-3">Satu (1) kecacatan kosmetik kecil, baki hayat bateri melebihi 80%.</td>
+                                            <td class="p-3 text-right font-bold text-teal-600">1.00</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-bold text-blue-600">B</td>
+                                            <td class="p-3 font-medium">Baik (Good)</td>
+                                            <td class="p-3">Dua atau tiga calar kosmetik biasa, bateri antara 60% hingga 80%.</td>
+                                            <td class="p-3 text-right font-bold text-blue-600">0.90</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-bold text-amber-600">C</td>
+                                            <td class="p-3 font-medium">Sederhana (Fair)</td>
+                                            <td class="p-3">Calar ketara, kemek sudut casing, pressure mark pada skrin, bateri bawah 60%.</td>
+                                            <td class="p-3 text-right font-bold text-amber-600">0.75</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200 bg-red-50/50">
+                                            <td class="p-3 font-bold text-brand-red">D</td>
+                                            <td class="p-3 font-medium">Gagal (Defective)</td>
+                                            <td class="p-3">Skrin pecah, BIOS berkunci, motherboard gagal ujian kuasa. strictly tiada jualan.</td>
+                                            <td class="p-3 text-right font-bold text-brand-red">0.00 (Return Only)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Appendix F -->
+                        <div class="space-y-3">
+                            <h4 class="font-extrabold text-brand-slate flex items-center gap-2 text-base"><span class="bg-brand-red text-white text-xs px-2 py-0.5 rounded">Jadual F</span> Kadar Man-Day, Upah Kabel &amp; Sistem Keselamatan (2026)</h4>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-left text-xs border border-slate-200 rounded-lg">
+                                    <thead>
+                                        <tr class="bg-slate-900 text-white font-bold">
+                                            <th class="p-3">Peranan / Jenis Kerja / Peranti</th>
+                                            <th class="p-3">Kriteria Kepakaran / Skop Kerja</th>
+                                            <th class="p-3 text-center">Kadar Standard (RM/Day)</th>
+                                            <th class="p-3 text-center">Kadar Premium/Malam (RM/Day)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-slate-700">
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-bold">Junior Technician</td>
+                                            <td class="p-3 text-slate-500">Pemasangan fizikal peranti, format OS, pemasangan kamera CCTV &amp; EM lock, penarikan kabel.</td>
+                                            <td class="p-3 text-center font-semibold">RM 300 - RM 450</td>
+                                            <td class="p-3 text-center font-semibold text-brand-red">RM 450 - RM 650</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-bold">Senior System Engineer</td>
+                                            <td class="p-3 text-slate-500">Setup Active Directory, Windows/Linux Server, konfigurasi rangkaian CCTV NVR, setup biometrik reader.</td>
+                                            <td class="p-3 text-center font-semibold">RM 800 - RM 1,200</td>
+                                            <td class="p-3 text-center font-semibold text-brand-red">RM 1,200 - RM 1,800</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-bold">Network/Security Specialist</td>
+                                            <td class="p-3 text-slate-500">Setup Managed Switch (L3), integrasi firewall, pembahagian VLAN untuk segmen CCTV &amp; sistem akses.</td>
+                                            <td class="p-3 text-center font-semibold">RM 1,500 - RM 2,200</td>
+                                            <td class="p-3 text-center font-semibold text-brand-red">RM 2,200 - RM 3,000</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200">
+                                            <td class="p-3 font-bold">Project Manager (PM)</td>
+                                            <td class="p-3 text-slate-500">Pengawasan kemajuan pemasangan tapak, reka bentuk solusi, penyediaan dokumentasi serah tugas.</td>
+                                            <td class="p-3 text-center font-semibold">RM 1,200 - RM 1,800</td>
+                                            <td class="p-3 text-center font-semibold text-brand-red">RM 1,800 - RM 2,500</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200 bg-red-50/20">
+                                            <td class="p-3 font-bold">Cat6 UTP Cable Point</td>
+                                            <td class="p-3 text-slate-500">Upah penarikan kabel rangkaian tembaga termasuk faceplate &amp; labeling (Per Point).</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate" colspan="2">RM 120 - RM 180 / point</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200 bg-red-50/20">
+                                            <td class="p-3 font-bold">Fiber Optic Splicing</td>
+                                            <td class="p-3 text-slate-500">Upah penarikan kabel gentian optik bangunan, splicing, termination (Per Core).</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate" colspan="2">RM 250 - RM 400 / core</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200 bg-red-50/20">
+                                            <td class="p-3 font-bold">CCTV Camera Installation</td>
+                                            <td class="p-3 text-slate-500">Upah pemasangan fizikal kamera, bracket, and penyambungan ke junction box (Per Unit).</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate" colspan="2">RM 100 - RM 150 / unit</td>
+                                        </tr>
+                                        <tr class="border-b border-slate-200 bg-red-50/20">
+                                            <td class="p-3 font-bold">Door Access System Installation</td>
+                                            <td class="p-3 text-slate-500">Pemasangan fizikal set EM lock, key switch, biometric reader, exit button, and bracket pintu (Per Pintu).</td>
+                                            <td class="p-3 text-center font-bold text-brand-slate" colspan="2">RM 250 - RM 400 / pintu</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
